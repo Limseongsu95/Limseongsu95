@@ -37,8 +37,8 @@
 ---
 
 ### 📊 Other Projects
-- **[National-Population](https://github.com/Limseongsu95/National-Population)** — 서울시 인구 데이터 수집·분석 및 웹 대시보드 구현 (`Python` `Streamlit` `Flask` `React` `MongoDB`)
-- **[population-insight-app](https://github.com/Limseongsu95/population-insight-app)** — 인구 데이터 시각화 및 인사이트 탐색 웹 애플리케이션
+- **[population-insight-app](https://github.com/Limseongsu95/population-insight-app)** — 서울시 각 구의 남녀 인구 데이터 시각화, 향후 5년 인구 예측 및 AI 기반 통계 인사이트·정책 제언 웹 애플리케이션 (`Python` `Folium` `GeoJSON` `matplotlib`)
+- **[National-Population](https://github.com/Limseongsu95/National-Population)** — UN 인구 데이터셋 기반 국가별 출생·사망률 변화 분석 및 예측 시각화 대시보드 (`Python` `Data Visualization`)
 
 ---
 
