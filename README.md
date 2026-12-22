@@ -1,44 +1,55 @@
-# Hi, I'm Seongsu Lim (임성수) 👋
+# 안녕하세요, 임성수입니다.
 
-**QA Engineer / SDET** aiming to build reliable, automated release quality gates.  
-단순 수동 테스트를 넘어 **API 계약, 보안(DAST), 시각적 회귀, 웹 접근성(WCAG), 반응형 E2E, 성능 부하(SLA), SQL 데이터 정합성**을 하나의 CI/CD 파이프라인으로 자동화하는 데 집중하고 있습니다.
-
----
-
-## 🛠️ Tech Stack & Tools
-- **Test Automation:** Playwright, pytest, Locust, requests
-- **Backend & Data:** Python, FastAPI, SQLite, MongoDB, SQL (Data Quality Audit)
-- **CI/CD & DevOps:** GitHub Actions (Multi-Stage DAG, Cross-Browser Matrix), Job Summary Reporting
-- **QA & Diagnostics:** OpenAPI Contract, OWASP DAST Basics, Visual Pixel Diff (Pillow), WCAG 2.1 a11y, Jira / Confluence
+> **반복은 자동화로 줄이고, 서비스의 완성도는 데이터로 높이는 IT 실무자**입니다.  
+> 현업 QA 경험을 바탕으로 **웹 UI · API · 보안 · 시각적 회귀 · 성능 부하 · SQL 데이터 품질 검증**까지 아우르는 자동화 파이프라인과 관제 시스템을 구축하고 있습니다.
 
 ---
 
-## 🚀 Featured QA Engineering Projects
+### 🛠 Tech Stack & Tools
 
-### 1. [Enterprise Quality Gate Hub](https://github.com/Limseongsu95/qa-enterprise-quality-gate-hub) ⭐ Flagship
-배포 전 종합 품질 게이트(Release Quality Gate)를 단일 저장소에 구현한 엔터프라이즈급 풀스택 QA 자동화 플랫폼입니다.
-- **3-Stage DAG CI/CD Pipeline:** `Build & Bootstrap` → 4개 병렬 검증(`API Contract`, `Security DAST`, `Visual/a11y/E2E`, `Locust SLA & SQL DQ`) → `Release Quality Gate & Dashboard`
-- **7 Core Quality Gates:**
-  - **API & Auth:** OpenAPI 스펙 계약 검증, HMAC 토큰 위변조 방어, RBAC(403), 경계값 검증
-  - **Security (DAST):** SQL Injection, 로그인 우회, Reflected XSS, 민감 정보 노출 차단
-  - **Visual & a11y:** Light/Dark 모드 픽셀 Diff 이미지 생성, WCAG 2.1 핵심 DOM 자동 감사
-  - **Performance & Data:** Locust 계단식 부하 테스트(P95 SLA 자동 판정), SQL 3자 대사(중복 결제·금액 불일치·고아 결제·음수 재고)
-- **Automated Reporting & Collaboration:** 통합 HTML 대시보드, GitHub Job Summary(`RELEASE APPROVED` / `BLOCKED`), Jira 버그 티켓 초안 & Slack 알림 페이로드 자동 생성
+**Automation & Testing**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square&logo=locust&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### 2. [QA Fullstack E-Commerce Lab](https://github.com/Limseongsu95/qa-fullstack-ecommerce-lab)
-자체 구축한 FastAPI 미니 이커머스 서비스를 대상으로 **크로스 브라우저 병렬 Matrix 및 네트워크 장애 모킹(Chaos Testing)**을 수행하는 E2E 자동화 프로젝트입니다.
-- **Cross-Browser Matrix:** GitHub Actions에서 `Chromium`, `Firefox`, `WebKit` 3개 브라우저 동시 병렬 검증
-- **Chaos Mocking (`page.route()`):** API 500 장애 주입, 빈 배열 Boundary UI, 결제 실패 시 장바구니 데이터 보존 검증
-- **Failure Diagnostics:** 실패 시 풀페이지 스크린샷 및 Playwright Trace 자동 아티팩트 저장 + JUnit XML 기반 Job Summary 리포트
-
----
-
-## 🏆 Awards & Milestones
-- **동상** — 추계학술대회 (서울시 인구 웹 대시보드 / Python, Streamlit, Flask, React.js, MongoDB, 2025)
-- **안랩(AhnLab) 특별상** — AISW 한신페스티벌 (2025)
-- **정보처리기사 필기 합격** (2025)
+**Data, Dashboard & Collaboration**
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 📫 Contact
-- **GitHub:** [@Limseongsu95](https://github.com/Limseongsu95)
+### 📂 Featured QA Engineering Projects
+
+| 영역 | 프로젝트 | 핵심 내용 | 기술 스택 |
+| :--- | :--- | :--- | :--- |
+| **Quality Gate ⭐** | **[qa-enterprise-quality-gate-hub](https://github.com/Limseongsu95/qa-enterprise-quality-gate-hub)** | FastAPI·SQLite 기반 7대 품질 게이트(API 계약, DAST 보안, 시각적 회귀, WCAG 접근성, 반응형 E2E, Locust SLA, SQL DQ) **3-Stage DAG 병렬 CI/CD** 및 통합 HTML 대시보드·Jira/Slack 알림 자동화 | `FastAPI` `SQLite` `Playwright` `Locust` `GitHub Actions` |
+| **DB / DQ** | **[qa-sql-data-validation](https://github.com/Limseongsu95/qa-sql-data-validation)** | 정규화 이커머스 DB(1,000건+) 6대 결함 시뮬레이터, SQL 검증 엔진, Streamlit 품질 관제 대시보드 및 pytest CI | `Python` `SQL` `SQLite` `Streamlit` `pytest` |
+| **Performance** | **[qa-performance-locust](https://github.com/Limseongsu95/qa-performance-locust)** | 계단식 부하 모델(`LoadTestShape`), 가중치 시나리오, SLA 품질 게이트 자동 판정 및 HTML/CSV 리포트 CI | `Python` `Locust` `GitHub Actions` |
+| **UI E2E** | **[qa-playwright-e2e](https://github.com/Limseongsu95/qa-playwright-e2e)** | POM 패턴 기반 웹 UI E2E 테스트 자동화 및 실패 시 스크린샷 저장 CI 구축 | `Python` `Playwright` `pytest` |
+| **API** | **[qa-api-automation](https://github.com/Limseongsu95/qa-api-automation)** | API 클라이언트 분리, JSON Schema·SLA·CRUD·예외 검증 및 HTML 리포트 자동 생성 | `Python` `requests` `jsonschema` |
+| **Test Design** | **[qa-test-design-cases](https://github.com/Limseongsu95/qa-test-design-cases)** | ISTQB 기법(EP, BVA, Pairwise) 기반 테스트 계획서, TC 표, 실무형 결함 리포트 문서화 | `Markdown` `ISTQB` `Jira` |
+
+---
+
+### 📊 Other Projects
+- **[National-Population](https://github.com/Limseongsu95/National-Population)** — 서울시 인구 데이터 수집·분석 및 웹 대시보드 구현 (`Python` `Streamlit` `Flask` `React` `MongoDB`)
+- **[population-insight-app](https://github.com/Limseongsu95/population-insight-app)** — 인구 데이터 시각화 및 인사이트 탐색 웹 애플리케이션
+
+---
+
+### 🏆 Awards & Highlights
+- **한신 AISW 경진대회** — 안랩(AhnLab) 특별상
+- **추계학술대회** — 대학생 부문 동상
+
+---
+
+### 📫 Contact
+- **Email:** sungsu1118@naver.com
+- **GitHub:** [github.com/Limseongsu95](https://github.com/Limseongsu95)
