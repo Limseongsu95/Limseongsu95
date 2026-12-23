@@ -1,7 +1,7 @@
 # 안녕하세요, 임성수입니다.
 
-> **반복은 자동화로 줄이고, 서비스의 완성도는 데이터로 높이는 IT 실무자**입니다.  
-> 현업 QA 경험을 바탕으로 **웹 UI · API · 보안 · 시각적 회귀 · 성능 부하 · SQL 데이터 품질 검증**까지 아우르는 자동화 파이프라인과 관제 시스템을 구축하고 있습니다.
+> **반복은 자동화로 줄이고, 서비스의 완성도는 데이터로 높이는 QA 엔지니어 / SDET**입니다.  
+> 현업 QA 경험을 바탕으로 **웹 UI · API · 보안 · 시각적 회귀 · 성능 부하 · SQL 데이터 정합성 · LLM 평가/가드레일**까지 아우르는 8대 품질 게이트와 PR 자동 차단 파이프라인을 구축하고 있습니다.
 
 ---
 
@@ -14,6 +14,8 @@
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Locust](https://img.shields.io/badge/Locust-00A651?style=flat-square&logo=locust&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![LLM Eval](https://img.shields.io/badge/LLM_Eval-111827?style=flat-square)
 
 **Data, Dashboard & Collaboration**
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -29,7 +31,7 @@
 
 | 영역 | 프로젝트 | 핵심 내용 | 기술 스택 |
 | :--- | :--- | :--- | :--- |
-| **Quality Gate ⭐** | **[qa-enterprise-quality-gate-hub](https://github.com/Limseongsu95/qa-enterprise-quality-gate-hub)** | FastAPI·SQLite 기반 7대 품질 게이트(API 계약, DAST 보안, 시각적 회귀, WCAG 접근성, 반응형 E2E, Locust SLA, SQL DQ) **3-Stage DAG 병렬 CI/CD** 및 통합 HTML 대시보드·Jira/Slack 알림 자동화 | `FastAPI` `SQLite` `Playwright` `Locust` `GitHub Actions` |
+| **Quality Gate ⭐** | **[qa-enterprise-quality-gate-hub](https://github.com/Limseongsu95/qa-enterprise-quality-gate-hub)** | FastAPI·SQLite 기반 **8대 품질 게이트**(API 계약, DAST 보안, 시각적 회귀, WCAG 접근성, 반응형 E2E, Locust SLA, SQL DQ, **LLM 평가·가드레일**) 병렬 CI/CD DAG, 통합 HTML 대시보드·PR 자동 차단/봇 코멘트([PR #1 데모](https://github.com/Limseongsu95/qa-enterprise-quality-gate-hub/pull/1)), Docker Compose 재현 환경 및 Jira/Slack 알림 자동화 | `FastAPI` `SQLite` `Playwright` `Locust` `GitHub Actions` `Docker` |
 | **DB / DQ** | **[qa-sql-data-validation](https://github.com/Limseongsu95/qa-sql-data-validation)** | 정규화 이커머스 DB(1,000건+) 6대 결함 시뮬레이터, SQL 검증 엔진, Streamlit 품질 관제 대시보드 및 pytest CI | `Python` `SQL` `SQLite` `Streamlit` `pytest` |
 | **Performance** | **[qa-performance-locust](https://github.com/Limseongsu95/qa-performance-locust)** | 계단식 부하 모델(`LoadTestShape`), 가중치 시나리오, SLA 품질 게이트 자동 판정 및 HTML/CSV 리포트 CI | `Python` `Locust` `GitHub Actions` |
 | **UI E2E** | **[qa-playwright-e2e](https://github.com/Limseongsu95/qa-playwright-e2e)** | POM 패턴 기반 웹 UI E2E 테스트 자동화 및 실패 시 스크린샷 저장 CI 구축 | `Python` `Playwright` `pytest` |
